@@ -1,1 +1,1 @@
-ZOMU website\n\nOpen index.html in a browser to preview the site.\nUpload the contents of this folder to a GitHub repository or GitHub Pages.\nThe site is static and does not require a build step.\n
+
